@@ -173,3 +173,12 @@ footer {
 }
 
 a { color: var(--color-link); }
+
+.updated {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+/* The game shows its own title, and opens these pages with #in-game. */
+#in-game:target header { display: none; }
+#in-game:target main { margin-top: 0; padding-top: 16px; }
